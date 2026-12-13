@@ -1,0 +1,22 @@
+{
+  "training_cards": 300,
+  "training_rows": 1200,
+  "test_cards": 100,
+  "test_rows": 400,
+  "training_seed": 41,
+  "test_seed": 10041,
+  "results": [
+    {
+      "method": "Monotone boosting",
+      "brier_score": 0.15913029928457362,
+      "log_loss": 0.49149601675682647,
+      "accuracy_at_05": 0.76
+    },
+    {
+      "method": "Training prevalence",
+      "brier_score": 0.24809236111111105,
+      "log_loss": 0.6893277714687565,
+      "accuracy_at_05": 0.545
+    }
+  ]
+}
